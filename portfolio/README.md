@@ -1,4 +1,4 @@
-# Alex Morgan — Personal Portfolio Website
+# santanu pradhan — Personal Portfolio Website
 
 A fully responsive personal portfolio website with an admin dashboard.
 Built with pure **HTML5**, **CSS3**, and **Vanilla JavaScript** — no frameworks or build tools required.
