@@ -1,0 +1,51 @@
+/* ============================================================
+   variables.css — Design tokens & CSS custom properties
+   ============================================================ */
+
+:root {
+  /* Background layers */
+  --bg:       #0a0a0f;
+  --bg2:      #111118;
+  --bg3:      #1a1a24;
+  --card:     #13131c;
+
+  /* Borders */
+  --border:   rgba(255, 255, 255, 0.07);
+  --border-hover: rgba(212, 168, 83, 0.3);
+
+  /* Gold accent palette */
+  --gold:     #d4a853;
+  --gold2:    #f0c97a;
+  --gold-glow: rgba(212, 168, 83, 0.35);
+
+  /* Text */
+  --text:     #f0ede8;
+  --muted:    #7a7a8a;
+  --muted2:   #55556a;
+
+  /* Other accents */
+  --accent:   #6c63ff;
+  --accent2:  #a78bfa;
+  --green:    #4ade80;
+  --red:      #f87171;
+  --yellow:   #fbbf24;
+
+  /* Shape */
+  --r:        12px;
+  --r2:       20px;
+  --r3:       28px;
+
+  /* Shadow */
+  --shadow:   0 20px 60px rgba(0, 0, 0, 0.6);
+  --shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.4);
+
+  /* Typography */
+  --font-display: 'Playfair Display', serif;
+  --font-body:    'DM Sans', sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+
+  /* Transitions */
+  --t-fast:   0.2s ease;
+  --t-mid:    0.3s ease;
+  --t-slow:   0.6s ease;
+}

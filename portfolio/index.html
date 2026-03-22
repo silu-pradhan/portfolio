@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Santanu Pradhan — Full-Stack Developer & UI/UX Designer portfolio." />
+  <title>Santanu Pradhan — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets (order matters) -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════════
+       NAVIGATION
+       ════════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">SP.</div>
+
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="#" class="nav-admin-btn" onclick="openAdminLogin(event)">🔒 Admin</a>
+    </div>
+
+    <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about"   onclick="closeMobile()">About</a>
+    <a href="#skills"  onclick="closeMobile()">Skills</a>
+    <a href="#projects" onclick="closeMobile()">Projects</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+    <a href="#" class="mob-admin" onclick="openAdminLogin(event); closeMobile();">🔒 Admin</a>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════════
+       HERO
+       ════════════════════════════════════════════════ -->
+  <section id="hero">
+    <div>
+      <div class="hero-badge">✦ Available for opportunities</div>
+
+      <h1 class="hero-title">
+        santanu<br />
+        <span class="gradient-text">Pradhan</span>
+      </h1>
+
+      <p class="hero-sub">
+        Full-Stack Developer &amp; Devops and Ml engineer.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#projects" class="btn btn-primary">View Projects ↓</a>
+        <a href="#contact"  class="btn btn-outline">Get in Touch</a>
+      </div>
+
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════
+       ABOUT
+       ════════════════════════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Image -->
+        <div class="about-img-wrap reveal">
+          <div class="about-img-bg">
+            <span>👨‍💻</span>
+          </div>
+          <div class="about-tag">Fresher</div>
+        </div>
+
+        <!-- Text -->
+        <div class="about-text reveal">
+          <div class="section-label">// About Me</div>
+          <h2 class="section-title">Passionate about <em>building</em> the web</h2>
+          <p>
+            I'm a full-stack developer with a love for crafting beautiful,
+            performant applications. I thrive on turning complex problems
+            into elegant, intuitive interfaces.
+          </p>
+          <p>
+            When I'm not coding, you'll find me exploring design systems,
+            contributing to open source, or sipping coffee while reading
+            about new technologies.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-card">
+              <div class="stat-num">10+</div>
+              <div class="stat-label">Projects Done</div>
+            </div>
+           
+            <div class="stat-card">
+              <div class="stat-num">5+</div>
+              <div class="stat-label">Years Exp.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+
+  <!-- ════════════════════════════════════════════════
+       SKILLS
+       ════════════════════════════════════════════════ -->
+  <section id="skills">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <div class="section-label">// Tech Stack</div>
+        <h2 class="section-title">My <em>Skills</em></h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-name">Frontend Development</div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>React / Next.js</span><span>92%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="92"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>HTML &amp; CSS</span><span>96%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="96"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>JavaScript / TypeScript</span><span>88%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="88"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">⚙️</div>
+          <div class="skill-name">Backend Development</div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Node.js / Express</span><span>85%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Python / Django</span><span>78%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="78"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>REST / GraphQL</span><span>82%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="82"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">🗄️</div>
+          <div class="skill-name">Database &amp; Cloud</div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>PostgreSQL</span><span>80%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>MongoDB</span><span>75%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="75"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>AWS / GCP</span><span>70%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="70"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">🎯</div>
+          <div class="skill-name">Design &amp; Tools</div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Figma / Adobe XD</span><span>88%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="88"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Git / GitHub</span><span>94%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="94"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Docker / CI-CD</span><span>72%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-w="72"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+
+  <!-- ════════════════════════════════════════════════
+       PROJECTS
+       ════════════════════════════════════════════════ -->
+  <section id="projects">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <div class="section-label">// Portfolio</div>
+        <h2 class="section-title">Featured <em>Projects</em></h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-thumb" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">🛒</div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+            </div>
+            <div class="project-name">ShopVerse</div>
+            <p class="project-desc">A full-featured e-commerce platform with real-time inventory, payment gateway integration, and an admin analytics dashboard.</p>
+            <div class="project-links">
+              <a class="proj-link primary" href="#">↗ Live Demo</a>
+              <a class="proj-link" href="#">⌥ GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-thumb" style="background: linear-gradient(135deg, #0d1b2a, #1b4332);">💬</div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">WebSocket</span>
+              <span class="tag">Redis</span>
+            </div>
+            <div class="project-name">ChatFlow</div>
+            <p class="project-desc">Real-time messaging app with end-to-end encryption, file sharing, and collaborative workspaces for teams.</p>
+            <div class="project-links">
+              <a class="proj-link primary" href="#">↗ Live Demo</a>
+              <a class="proj-link" href="#">⌥ GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-thumb" style="background: linear-gradient(135deg, #2d1b69, #11998e);">📊</div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">Vue.js</span>
+              <span class="tag">D3.js</span>
+              <span class="tag">Python</span>
+            </div>
+            <div class="project-name">DataLens</div>
+            <p class="project-desc">Interactive data visualization dashboard that transforms complex datasets into beautiful, insightful charts and reports.</p>
+            <div class="project-links">
+              <a class="proj-link primary" href="#">↗ Live Demo</a>
+              <a class="proj-link" href="#">⌥ GitHub</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+
+  <!-- ════════════════════════════════════════════════
+       CONTACT
+       ════════════════════════════════════════════════ -->
+  <section id="contact">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <div class="section-label">// Contact</div>
+        <h2 class="section-title">Let's <em>Connect</em></h2>
+      </div>
+
+      <div class="contact-wrap">
+
+        <!-- Info -->
+        <div class="contact-info reveal">
+          <h3>Have a project in mind?</h3>
+          <p>
+            I'm always open to discussing new projects, creative ideas or
+            opportunities to be part of something amazing.
+          </p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">📧</div>
+              <div class="contact-item-text">
+                <div class="label">Email</div>
+                <div class="value">alex.morgan@email.com</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div class="contact-item-text">
+                <div class="label">Location</div>
+                <div class="value">San Francisco, CA</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">💼</div>
+              <div class="contact-item-text">
+                <div class="label">Status</div>
+                <div class="value status-available">● Available for Freelance</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-card reveal">
+          <form id="contactForm" onsubmit="submitContact(event)" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" placeholder="John" autocomplete="given-name" />
+                <div class="error-msg" id="fname-err"></div>
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" placeholder="Doe" autocomplete="family-name" />
+                <div class="error-msg" id="lname-err"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@example.com" autocomplete="email" />
+              <div class="error-msg" id="email-err"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Project Inquiry" />
+              <div class="error-msg" id="subject-err"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Tell me about your project…"></textarea>
+              <div class="error-msg" id="message-err"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+              Send Message ✉️
+            </button>
+
+            <div class="form-success" id="formSuccess">
+              ✅ Message sent! I'll get back to you soon.
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-logo">AM.</div>
+    <div class="footer-text">© 2025 Alex Morgan. Crafted with ♥</div>
+    <div class="social-links">
+      <div class="social-link" title="GitHub">🐙</div>
+      <div class="social-link" title="LinkedIn">💼</div>
+      <div class="social-link" title="Twitter">🐦</div>
+      <div class="social-link" title="Dribbble">🏀</div>
+    </div>
+  </footer>
+
+
+  <!-- ════════════════════════════════════════════════
+       ADMIN — LOGIN MODAL
+       ════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="adminLoginModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeAdminLogin()">✕</button>
+
+      <div class="modal-icon">🛡️</div>
+      <div class="modal-title">Admin Login</div>
+      <div class="modal-sub">Enter your credentials to access the dashboard.</div>
+
+      <div class="modal-error" id="loginError">
+        ⚠️ Invalid username or password. Please try again.
+      </div>
+
+      <div class="form-group">
+        <label for="adminUser">Username</label>
+        <input type="text" id="adminUser" placeholder="admin" autocomplete="username" />
+      </div>
+
+      <div class="form-group">
+        <label for="adminPass">Password</label>
+        <div class="pw-wrap">
+          <input type="password" id="adminPass" placeholder="••••••••" autocomplete="current-password" />
+          <button type="button" class="pw-toggle" onclick="togglePw()">
+            <span id="pwToggleIcon">👁</span>
+          </button>
+        </div>
+      </div>
+
+      <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="attemptLogin()">
+        Login →
+      </button>
+
+      <div class="modal-hint">Press <kbd>Enter</kbd> to submit</div>
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════════
+       ADMIN — DASHBOARD PANEL
+       ════════════════════════════════════════════════ -->
+  <div id="admin-panel">
+
+    <div class="admin-nav">
+      <div class="admin-nav-left">
+        <div class="admin-nav-title">🛡️ Admin Dashboard</div>
+        <span class="admin-badge">ADMIN</span>
+      </div>
+      <button class="admin-logout" onclick="adminLogout()">🚪 Logout</button>
+    </div>
+
+    <div class="admin-content">
+
+      <!-- Stats -->
+      <div class="admin-stats" id="adminStats"></div>
+
+      <!-- Messages -->
+      <div class="admin-section-header">
+        <div class="admin-section-title">📬 Contact Messages</div>
+        <button class="btn-danger" onclick="clearAllMessages()">🗑 Clear All</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="messages-table" id="messagesTable">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Sender</th>
+              <th>Subject</th>
+              <th>Message</th>
+              <th>Date</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="messagesBody"></tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════════
+       SCRIPTS (load order: main → contact → admin)
+       ════════════════════════════════════════════════ -->
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/admin.js"></script>
+
+</body>
+</html>
